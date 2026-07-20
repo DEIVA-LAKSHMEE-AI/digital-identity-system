@@ -1,0 +1,135 @@
+<svg width="100%" viewBox="0 0 800 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .layer-title { font-size: 18px; font-weight: bold; }
+      .box-title { font-size: 14px; font-weight: bold; }
+      .box-text { font-size: 12px; }
+      .layer-bg { fill: #f9f9f9; stroke: #ddd; stroke-width: 1; }
+      .box { stroke: #3B8BD4; stroke-width: 2; fill: #e6f1fb; }
+      .box:hover { fill: #cce5f7; }
+      .arrow { stroke: #666; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .label { font-size: 11px; fill: #666; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#666" />
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="400" y="35" class="layer-title" text-anchor="middle" fill="#1a1a1a">Digital Identity System Architecture</text>
+  <text x="400" y="55" text-anchor="middle" fill="#666" font-size="14">5-Layer Intelligent Document Processing Pipeline</text>
+
+  <!-- Layer 1: Data Ingestion -->
+  <g>
+    <text x="50" y="90" class="layer-title" fill="#3B8BD4">Layer 1: Data Ingestion</text>
+    
+    <rect x="50" y="110" width="220" height="70" class="box" rx="8"/>
+    <text x="160" y="135" class="box-title" text-anchor="middle">File Upload</text>
+    <text x="160" y="152" class="box-text" text-anchor="middle">PDFs, Docs, Images</text>
+    
+    <rect x="290" y="110" width="220" height="70" class="box" rx="8"/>
+    <text x="400" y="135" class="box-title" text-anchor="middle">Portfolio Links</text>
+    <text x="400" y="152" class="box-text" text-anchor="middle">GitHub, Websites</text>
+    
+    <rect x="530" y="110" width="220" height="70" class="box" rx="8"/>
+    <text x="640" y="135" class="box-title" text-anchor="middle">API Sources</text>
+    <text x="640" y="152" class="box-text" text-anchor="middle">Credentials, Certs</text>
+  </g>
+
+  <!-- Arrows Layer 1 to 2 -->
+  <line x1="160" y1="180" x2="160" y2="220" class="arrow"/>
+  <line x1="400" y1="180" x2="400" y2="220" class="arrow"/>
+  <line x1="640" y1="180" x2="640" y2="220" class="arrow"/>
+
+  <!-- Layer 2: AI Processing -->
+  <g>
+    <text x="50" y="210" class="layer-title" fill="#3B8BD4">Layer 2: AI Processing &amp; NLP</text>
+    
+    <rect x="50" y="230" width="700" height="100" class="box" rx="8"/>
+    <text x="400" y="258" class="box-title" text-anchor="middle" fill="#3B8BD4">Claude API / LLM Pipeline</text>
+    
+    <line x1="180" y1="270" x2="180" y2="315" stroke="#999" stroke-width="0.5"/>
+    <line x1="340" y1="270" x2="340" y2="315" stroke="#999" stroke-width="0.5"/>
+    <line x1="500" y1="270" x2="500" y2="315" stroke="#999" stroke-width="0.5"/>
+    <line x1="660" y1="270" x2="660" y2="315" stroke="#999" stroke-width="0.5"/>
+    
+    <text x="110" y="300" class="box-text">Extract Metadata</text>
+    <text x="270" y="300" class="box-text">Categorize</text>
+    <text x="420" y="300" class="box-text">Identify Skills</text>
+    <text x="570" y="300" class="box-text">Map Relations</text>
+  </g>
+
+  <!-- Arrows Layer 2 to 3 -->
+  <line x1="400" y1="330" x2="400" y2="370" class="arrow"/>
+
+  <!-- Layer 3: Semantic Intelligence -->
+  <g>
+    <text x="50" y="360" class="layer-title" fill="#3B8BD4">Layer 3: Semantic Intelligence</text>
+    
+    <rect x="50" y="380" width="330" height="100" class="box" rx="8"/>
+    <text x="215" y="410" class="box-title" text-anchor="middle">Text Embeddings</text>
+    <text x="215" y="428" class="box-text" text-anchor="middle">1536-dim vectors</text>
+    <text x="215" y="443" class="box-text" text-anchor="middle">Semantic search ready</text>
+    
+    <rect x="420" y="380" width="330" height="100" class="box" rx="8"/>
+    <text x="585" y="410" class="box-title" text-anchor="middle">Vector Database</text>
+    <text x="585" y="428" class="box-text" text-anchor="middle">Pinecone / Weaviate</text>
+    <text x="585" y="443" class="box-text" text-anchor="middle">Similarity search</text>
+  </g>
+
+  <!-- Arrow between embeddings and DB -->
+  <path d="M 380 430 L 420 430" class="arrow"/>
+
+  <!-- Arrows Layer 3 to 4 -->
+  <line x1="215" y1="480" x2="215" y2="520" class="arrow"/>
+  <line x1="585" y1="480" x2="585" y2="520" class="arrow"/>
+
+  <!-- Layer 4: Knowledge Graph -->
+  <g>
+    <text x="50" y="510" class="layer-title" fill="#3B8BD4">Layer 4: Knowledge Graph</text>
+    
+    <rect x="50" y="530" width="700" height="100" class="box" rx="8"/>
+    <text x="400" y="560" class="box-title" text-anchor="middle">Relationship Engine</text>
+    <text x="400" y="580" class="box-text" text-anchor="middle">Skill→Project | Cert→Skill | Internship→Career | Skill→Achievement</text>
+    <text x="400" y="598" class="box-text" text-anchor="middle">Graph DB: Neo4j / JSON RDF Structure</text>
+  </g>
+
+  <!-- Arrows Layer 4 to 5 -->
+  <line x1="400" y1="630" x2="400" y2="670" class="arrow"/>
+
+  <!-- Layer 5: Retrieval -->
+  <g>
+    <text x="50" y="660" class="layer-title" fill="#3B8BD4">Layer 5: Smart Retrieval &amp; Visualization</text>
+    
+    <rect x="50" y="680" width="220" height="80" class="box" rx="8"/>
+    <text x="160" y="710" class="box-title" text-anchor="middle">Timeline View</text>
+    <text x="160" y="728" class="box-text" text-anchor="middle">Journey mapping</text>
+    <text x="160" y="743" class="box-text" text-anchor="middle">Career progression</text>
+    
+    <rect x="290" y="680" width="220" height="80" class="box" rx="8"/>
+    <text x="400" y="710" class="box-title" text-anchor="middle">Smart Search</text>
+    <text x="400" y="728" class="box-text" text-anchor="middle">NL queries</text>
+    <text x="400" y="743" class="box-text" text-anchor="middle">Instant retrieval</text>
+    
+    <rect x="530" y="680" width="220" height="80" class="box" rx="8"/>
+    <text x="640" y="710" class="box-title" text-anchor="middle">Knowledge Map</text>
+    <text x="640" y="728" class="box-text" text-anchor="middle">Graph visualization</text>
+    <text x="640" y="743" class="box-text" text-anchor="middle">Connections</text>
+  </g>
+
+  <!-- Technologies legend -->
+  <g>
+    <rect x="50" y="800" width="700" height="80" fill="none" stroke="#ddd" stroke-width="1" rx="8"/>
+    <text x="70" y="825" font-size="12" font-weight="bold" fill="#1a1a1a">Key Technologies:</text>
+    <text x="70" y="845" class="label">• Claude API (NLP &amp; Categorization)</text>
+    <text x="70" y="860" class="label">• OpenAI Embeddings (1536-dimensional vectors)</text>
+    <text x="400" y="845" class="label">• Vector Database (Similarity Search)</text>
+    <text x="400" y="860" class="label">• Knowledge Graphs (Relationship Mapping)</text>
+  </g>
+
+  <!-- Data flow indicators -->
+  <text x="750" y="450" font-size="11" fill="#999">Data flows</text>
+  <text x="750" y="465" font-size="11" fill="#999">downward</text>
+  <text x="750" y="480" font-size="11" fill="#999">through</text>
+  <text x="750" y="495" font-size="11" fill="#999">pipeline</text>
+</svg>
