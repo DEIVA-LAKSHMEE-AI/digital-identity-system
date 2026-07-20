@@ -4,7 +4,7 @@
 
 **Not just cloud storage. A system that understands your growth, achievements, skills, and experiences—and makes them instantly accessible.**
 
-![Digital Identity System](https://via.placeholder.com/800x400?text=Digital+Identity+System)
+
 
 ## 🎯 The Problem It Solves
 
